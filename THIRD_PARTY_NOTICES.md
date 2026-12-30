@@ -8,9 +8,8 @@ The project currently imports the WireGuard implementation through the Go module
 - Upstream repository: https://github.com/mullvad/wireguard-go
 - Pinned revision: `v0.0.0-20250219120641-86ccb9b49b8f`
 - License: MIT
-- Copyright notice in the upstream license: Copyright (c) 2015-2025 WireGuard LLC. All Rights Reserved.
 
-The MIT license permits use, copying, modification, merging, publication, distribution, sublicensing and sale, subject to retaining the copyright and permission notice. The full license text is reproduced below.
+The upstream LICENSE file contains the MIT permission and disclaimer text reproduced below. It does not itself state a copyright holder or year, so this notice does not invent one. Preserve any copyright notices present in the upstream source files when redistributing those files.
 
 This notice applies to the identified third-party dependency. It does not establish a project-wide license for Vanilla Pecan Napoleon. The repository's own licensing terms remain to be selected and documented separately.
 
