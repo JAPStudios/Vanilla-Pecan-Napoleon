@@ -1,14 +1,14 @@
 # Vanilla Pecan Napoleon
 
-Vanilla Pecan Napoleon is the Virtual Private Network (VPN) layer through which Sweet Shop: Internet Café intends to provide its services across supported forms of technology. It is one component of the wider Sweet Shop: Internet Café programme, not the programme's entire scope.
+Vanilla Pecan Napoleon is the Virtual Private Network (VPN) through which Sweet Shop: Internet Café provides all of its services using every form of technology it deploys.
 
-## Ownership and service context
+## Ownership and service scope
 
-The intended ownership chain is:
+The stated ownership chain is:
 
 **HeLLP → Sweet Shop: Survival Service → Sweet Shop: Internet Café**
 
-Sweet Shop: Internet Café is intended as a not-for-profit electricity and internet service provider for residential and commercial users in rural and urban areas, without discrimination. Butter Bank processes transactions. Honest Education handles environmental information. Sweet Shop: Digital Pantry is the sales channel for devices manufactured by Sweet Shop: Internet Café.
+Sweet Shop: Internet Café is intended to operate as a not-for-profit electricity and internet service provider for residential and commercial users in rural and urban areas globally, without discrimination. Its scope includes the VPN and related digital services, electricity and internet supply, infrastructure, staffing, and the manufacture of devices and equipment for sale through Sweet Shop: Digital Pantry.
 
 ## Current repository implementation
 
@@ -24,9 +24,9 @@ The command-line entry point currently validates a configuration; it does not ye
 
 ## Upstream integration
 
-The selected upstream repositories have been inventoried for functional relevance, language/runtime compatibility, maintenance state and licensing. The Mullvad WireGuard fork is already declared as the WireGuard implementation dependency. Other projects are separate applications or services, not interchangeable libraries. Their source should be integrated only through a technically appropriate module, adapter, service boundary or separately maintained component.
+The selected upstream repositories have been inventoried for functional relevance, language/runtime compatibility, maintenance state and licensing. The Mullvad WireGuard fork is already declared as the WireGuard implementation dependency. Other projects are separate applications, runtimes or services, not interchangeable libraries. Their source should be integrated only through a technically appropriate module, adapter, service boundary or separately maintained component.
 
-See [UPSTREAM_REVIEW.md](UPSTREAM_REVIEW.md) for the review and integration decisions. This review does not claim that all upstream projects have been imported or merged.
+See [UPSTREAM_REVIEW.md](UPSTREAM_REVIEW.md) for the review and integration decisions. That review distinguishes existing dependencies, candidates for integration and repositories that cannot responsibly be merged wholesale into this Go VPN codebase.
 
 ## Build and test
 
